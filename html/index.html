@@ -6,16 +6,82 @@
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Portfolio</title>
+    <link rel="icon" href="../devImages/favicon.ico">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Press+Start+2P">
+    <link rel="stylesheet" href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css">
     <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/navbar.js" defer></script>
 </head>
 <body>
-
     <header class="header-nav">
         <nav class="nav" aria-label="main navigation">
-            <a href="resume.html" id="resume-nav">Resume</a>
-            <a href="index.html" id="home-nav">Home</a>
-            <a href="contact.html" id="contact-nav">Contact</a>
+            <a href="https://www.linkedin.com/in/jamellalvarez/" class="nav-social" aria-label="LinkedIn" target="_blank" rel="noopener">
+                <i class="nes-icon linkedin" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.github.com/AJamell" class="nav-social" aria-label="GitHub" target="_blank" rel="noopener">
+                <i class="nes-icon github" aria-hidden="true"></i>
+            </a>
+            <a href="index.html" class="nav-brand">
+                <i class="nes-icon trophy" aria-hidden="true"></i>
+            </a>
+            <a href="index.html" id="home-nav" class="nes-btn is-success">Home</a>
+            <a href="resume.html" id="resume-nav" class="nes-btn is-primary">Resume</a>
+            <a href="minigame.html" id="game-nav" class="nes-btn is-warning">MiniGame</a>
         </nav>
     </header>
+
+    <div class="nes-container with-title is-dark">
+    <h1 class="title">Player 1</h1>
+    <div class="player">
+        <img src="../devImages/pfp_512.png" alt="8-bit portrait of Jamell Alvarez" class="player-image">
+        <div>
+            <p>Hi, I'm Jamell Alvarez!</p>
+            <p>Computer Science student at Moravian University, graduating May 2027.</p>
+            <p>I'm passionate about programming, especially DevOps, Cloud Computing and Web Development.</p>
+            <p>Feel free to check out my resume or play my mini game!</p>
+        </div>
+    </div>
+    </div>
+
+    <section class="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+        <article class="nes-container with-title is-dark project">
+            <h3 class="title">Bigfoot Sightings</h3>
+            <p class="project-info">Fall 2026 | Python, scikit-learn, pandas</p>
+            <p>A team machine learning project that sorts about 5,000 Bigfoot reports into main, sub or scrap segments for a TV show. Our random forest found 88% of the main segments in our test data, compared to about 65% using the original report classes.</p>
+            <a href="https://github.com/AJamell/Bfro-Sightings-ML-Final" class="nes-btn is-primary" target="_blank" rel="noopener">View Code</a>
+        </article>
+
+        <article class="nes-container with-title is-dark project">
+            <h3 class="title">Agile Board</h3>
+            <p class="project-info">Fall 2026 | Python, Flask, PostgreSQL, AWS</p>
+            <p>A team web app where a project manager creates tasks, assigns them and tracks progress. It runs on AWS with a load balancer, auto scaling group, within a private and public subnet managed with secrets manager.</p>
+            <a href="https://github.com/AJamell/agile-board-phase2" class="nes-btn is-primary" target="_blank" rel="noopener">View Code</a>
+        </article>
+
+        <article class="nes-container with-title is-dark project">
+            <h3 class="title">Helix Jump</h3>
+            <p class="project-info">Fall 2025 | JavaScript, Three.js</p>
+            <p>A 3D arcade game where you rotate a tower to drop a bouncing ball through the gaps. It has three levels, and the platforms are shuffled every time you play.</p>
+            <a href="https://github.com/AJamell/ComputerGraphicsFinal" class="nes-btn is-primary" target="_blank" rel="noopener">View Code</a>
+        </article>
+
+        <article class="nes-container with-title is-dark project">
+            <h3 class="title">Image Hosting</h3>
+            <p class="project-info">Fall 2025 | Python, Flask, SQLite, AWS S3</p>
+            <p>A team web app for uploading and managing images. The images are stored in AWS S3, and GitHub Actions runs our tests.</p>
+            <a href="https://github.com/AJamell/ImageHosting" class="nes-btn is-primary" target="_blank" rel="noopener">View Code</a>
+        </article>
+
+        <article class="nes-container with-title is-dark project">
+            <h3 class="title">Discord Bot</h3>
+            <p class="project-info">Spring 2025 | Java, Docker, AWS</p>
+            <p>A Discord bot my team built that runs an anagram word game. We deployed it with Docker and GitHub Actions, and kept our keys in AWS Secrets Manager.</p>
+            <a href="https://github.com/AJamell/AnagramWordBot" class="nes-btn is-primary" target="_blank" rel="noopener">View Code</a>
+        </article>
+    </div>
+</section>
+</main>
 </body>
 </html>

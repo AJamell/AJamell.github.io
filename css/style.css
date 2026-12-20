@@ -1,16 +1,157 @@
+/* Background Section */
 body {
-    background-color: darkslategray;
+    background-color: #008080;
+    color: white;
+    font-family: "Press Start 2P", cursive;
+    padding-top: 80px;
 }
+
+
+/* Nav Section */
 .header-nav {
     position: fixed;
-    top: 16px;
-    right: 16px;
+    top: 0;
+    left: 0;
+    right: 0;
     z-index: 1000;
+    padding: 12px 16px;
+    background-color: #bcbcbc;
+    border-bottom: 4px solid white;
+    transition: transform 0.3s ease; /* Nav transition for hiding nav bar while scrolling */
 }
 
 .header-nav .nav {
     display: flex;
+    flex-wrap: wrap;
     gap: 12px;
     align-items: center;
+    justify-content: flex-end;
 }
 
+.header-nav.nav-hidden:not(:focus-within) {
+    transform: translateY(-100%);
+}
+
+.nav-brand,
+.nav-social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-brand,
+.nav-brand:hover {
+    color: #212529;
+}
+
+#home-nav {
+    margin-left: auto;
+}
+
+/* Home Section */
+.home-section {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+}
+
+/* Resume Section */
+.resume-section {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+    text-align: center;
+}
+
+.resume-frame {
+    margin: 24px 0;
+    padding: 16px;
+    background-color: #bcbcbc;
+    border: 6px solid black;
+}
+
+.resume-frame img {
+    display: block;
+    width: 100%;
+}
+
+/* Minigame Section */
+.game-section {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+    text-align: center;
+}
+
+.game-frame {
+    margin: 24px 0;
+    border: 6px solid black;
+}
+
+#game {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: #92cc41;
+    image-rendering: pixelated;
+}
+
+#game-progress {
+    margin: 0;
+}
+
+/* Projects Section */
+.projects {
+    margin-top: 48px;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 16px;
+    margin-top: 32px;
+}
+
+/* The first project gets the full row */
+.project:first-child {
+    grid-column: 1 / -1;
+}
+
+.project-info {
+    color: #f7d51d;
+    font-size: 12px;
+}
+
+/* One column on small screens */
+@media (max-width: 900px) {
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* The nav takes up two rows on phones */
+@media (max-width: 600px) {
+    body {
+        padding-top: 144px;
+    }
+}
+
+/* Player 1 Section */
+.player {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.player-image {
+    width: 200px;
+    border: 4px solid white;
+    image-rendering: pixelated;
+}
+
+/* Picture goes above the text on small screens */
+@media (max-width: 700px) {
+    .player {
+        flex-direction: column;
+    }
+}
